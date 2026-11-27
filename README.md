@@ -49,6 +49,10 @@ Once it succeeds, press the Upload (-> button) to flash the code to the ESP32.
 Upon first boot, you won't have any wifi saved. Connect your phone to the "ESP32-Telemetry-Setup" 
 network and choose your WiFi in the page that opens. Credentials are remembered afterwards. 
 
+# Notes: 
+
+millis() uses and returns unsigned integers, so I used the data type "unsigned long". 
+
 
 
 
